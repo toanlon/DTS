@@ -4,6 +4,8 @@ DTS đọc dữ liệu bảng, giữ nguyên tệp nguồn trong Bronze, kiểm 
 
 Dashboard hỗ trợ nhập nhiều tệp, xem metadata, xuất kết quả và tính Data Trust Score cho General, Y tế và Tài chính. Xem [quy trình nhập dữ liệu](REAL_DATA_IMPORT.md) và [hướng dẫn bằng chứng và rule](EVIDENCE_REQUIREMENTS.md).
 
+Thiết kế thực nghiệm cho pipeline và scoring hiện tại: [EXPERIMENT_DESIGN.md](EXPERIMENT_DESIGN.md).
+
 ## Chạy bằng Docker
 
 Cần Docker Desktop (hoặc Docker Engine) có hỗ trợ Docker Compose. Từ thư mục gốc của dự án, build image và chạy dashboard:
